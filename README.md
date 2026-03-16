@@ -26,6 +26,10 @@ A clone of the Netflix app showcasing a new recently viewed feature.
 
 **Solution:** Relocate the user's recently viewed content to a prominent location so they can easily review material and improve the overall user experience.
 
+![Netflix Landing Page](images/netflix-1.png)
+![Netflix Home](images/netflix-2.png)
+![Netflix Recently Viewed](images/netflix-3.png)
+
 ---
 
 ## 3. Airbnb Experiences Clone
@@ -38,6 +42,11 @@ A clone of the Airbnb Experiences feature.
 **Problem:** Travelers struggle to find authentic, affordable excursions.
 
 **Solution:** Expand and build a dual-sided excursion marketplace for travelers to search, filter, and book unique experiences.
+
+![Airbnb Landing Page](images/airbnb-1.png)
+![Airbnb Explore](images/airbnb-2.png)
+![Airbnb Booking](images/airbnb-3.png)
+![Airbnb Dashboard](images/airbnb-4.png)
 
 ---
 
